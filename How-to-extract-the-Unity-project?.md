@@ -2,6 +2,8 @@ If you want to add custom features like models, SFXs and UIs, it's useful to be 
 
 In this page, I will go over how to achieve such thing.
 
+(This is more of a starting point, not a complete answer)
+
 ## How to Obtain the game
 Of course, you need the game itself in order to extract the project. You can simply buy the game on Steam or obtain it through other ways. I'm not encouraging piracy. All you need to know is that you need the executable.
 
