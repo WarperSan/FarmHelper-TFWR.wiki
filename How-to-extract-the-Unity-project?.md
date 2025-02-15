@@ -5,7 +5,7 @@ In this page, I will go over how to achieve such thing.
 ## How to Obtain the game
 Of course, you need the game itself in order to extract the project. You can simply buy the game on Steam or obtain it through other ways. I'm not encouraging piracy. All you need to know is that you need the executable.
 
-## How to Extract the project
+## How to Extract the Project
 Here are every step needed to get the Unity project from the executable:
 1. Download the Unity `2021.3.45f1`
 
@@ -36,3 +36,14 @@ Admire this cat while you are waiting:
 11. Enjoy the project
 
 Now that you have the Unity project, you can start using the game's assets or build your owns.
+
+## Fixing the Project
+
+When opening the project for the first time, you might came across errors with the project. Decompiling does not tend to make the most functional projects. However, it is possible to fix the project in order to make it work.
+
+### Fix Broken DLLs
+
+If an issue like `Unloading broken assembly 'AnyDLLFile', this assembly can cause crashes in the runtime` came up, here is how you fix it:
+1. Select the broken DLL
+2. In the Inspector, change the OS to `Windows`
+3. Click `Apply`
