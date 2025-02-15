@@ -29,30 +29,38 @@ This created two folders: `AuxiliaryFiles` and `ExportedProject`.
 
 Just a head's up: this can take a while. Normally, only the first time should take as long (due to downloading missing libraries and stuff).
 
-Admire this cat while you are waiting:
-
-<img src="https://www.icegif.com/wp-content/uploads/2023/09/icegif-362.gif" width="50" height="50" />
-
 11. Enjoy the project
 
 Now that you have the Unity project, you can start using the game's assets or build your owns.
 
 ## Fixing the Project
 
-When opening the project for the first time, you might came across errors with the project. Decompiling does not tend to make the most functional projects. However, it is possible to fix the project in order to make it work.
+When opening the project for the first time, you might came across errors with the project. Decompiling does not tend to make the most functional projects. However, it is possible to fix the project in order to make it work. In this section, we will go over each possible error and how to fix it. 
+
+**_Make sure to fix errors before fixing warnings_**
 
 ### Broken DLLs
 
-If an issue like `Unloading broken assembly 'AnyDLLFile', this assembly can cause crashes in the runtime` came up, here is how you fix it:
+If an issue like `Unloading broken assembly 'AnyDLLFile', this assembly can cause crashes in the runtime` comes up, here is how you fix it:
 1. Select the broken DLL
-2. In the Inspector, change the OS to `Windows`
+2. In the Inspector, change the OS in the Editor Settings to `Windows`
 3. Click `Apply`
 
 ### Black Scene
 
-This issue occurs, because the render pipeline is broken. Here is how you fix it:
-1. Delete `Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll`
-2. Click `Windows` then `Package Manager`
-3. Select the `Unity Registry`
-4. Install `Universal RP`
-5. Close and reopen the project
+If you can't see anything in the `Scene` window, make sure both `Unity.RenderPipelines.Universal.Runtime.dll` and `Unity.RenderPipelines.Core.Runtime.dll` both have `Windows` as their OS.
+
+### Missing Behaviors
+
+If an issue like `The referenced script (ClassName) on this Behaviour is missing!` came up, here is how you fix it:
+1. Go to `Assets/Plugins`
+2. Select `Core.dll`
+3. In the Inspector, change the OS to `Any OS`
+4. Click `Apply`
+5. Repeat steps 2 to 4 with `Utils.dll`
+
+***
+
+cat:
+
+<img src="https://www.icegif.com/wp-content/uploads/2023/09/icegif-362.gif" width="50" height="50" />
