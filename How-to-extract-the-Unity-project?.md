@@ -48,7 +48,9 @@ If an issue like `Unloading broken assembly 'AnyDLLFile', this assembly can caus
 
 ### Black Scene
 
-If you can't see anything in the `Scene` window, make sure both `Unity.RenderPipelines.Universal.Runtime.dll` and `Unity.RenderPipelines.Core.Runtime.dll` both have `Windows` as their OS.
+If you can't see anything in the `Scene` window, make sure the following files have their OS set to `Windows`:
+- `Unity.RenderPipelines.Universal.Runtime.dll`
+- `Unity.RenderPipelines.Core.Runtime.dll`
 
 ### Missing Behaviors
 
