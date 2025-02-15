@@ -55,11 +55,18 @@ If you can't see anything in the `Scene` window, make sure the following files h
 ### Missing Behaviors
 
 If an issue like `The referenced script (ClassName) on this Behaviour is missing!` came up, here is how you fix it:
-1. Go to `Assets/Plugins`
-2. Select `Core.dll`
-3. In the Inspector, change the OS to `Any OS`
-4. Click `Apply`
-5. Repeat steps 2 to 4 with `Utils.dll`
+1. Go to `Windows` then `Package Manager`
+2. Select `Unity Registry`
+3. Install `Unity UI` and `TextMeshPro`
+4. Go to `Windows`, `TextMeshPro` then `Import TMP Examples and Extras`
+5. Click `Import`
+6. Go to `Assets/Plugins`
+7. Select `Core.dll`
+8. In the Inspector, change the OS to `Any OS`
+9. Click `Apply`
+10. Repeat steps 2 to 4 with `Utils.dll` and `Unity.TextMeshPro.dll`
+11. Go to `Windows` then `Package Manager`
+12. Remove `TextMeshPro`
 
 ***
 
