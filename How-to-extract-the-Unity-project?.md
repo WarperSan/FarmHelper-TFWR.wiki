@@ -41,9 +41,18 @@ Now that you have the Unity project, you can start using the game's assets or bu
 
 When opening the project for the first time, you might came across errors with the project. Decompiling does not tend to make the most functional projects. However, it is possible to fix the project in order to make it work.
 
-### Fix Broken DLLs
+### Broken DLLs
 
 If an issue like `Unloading broken assembly 'AnyDLLFile', this assembly can cause crashes in the runtime` came up, here is how you fix it:
 1. Select the broken DLL
 2. In the Inspector, change the OS to `Windows`
 3. Click `Apply`
+
+### Black Scene
+
+This issue occurs, because the render pipeline is broken. Here is how you fix it:
+1. Delete `Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll`
+2. Click `Windows` then `Package Manager`
+3. Select the `Unity Registry`
+4. Install `Universal RP`
+5. Close and reopen the project
